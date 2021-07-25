@@ -13,7 +13,7 @@ Scrum
 Meeting Log
 </summary>
 <ul>
-<li><a href=""> 210725 회의록</a></li>
+<li><a href="https://github.com/youngminshim-de/airbnb/wiki/20210725-%ED%9A%8C%EC%9D%98"> 210725 회의록</a></li>
 </ul>
 </details>
 <h2>📖 GROUND RULE</h2>
